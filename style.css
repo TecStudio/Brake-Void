@@ -1,0 +1,29 @@
+body {
+  background-color: #0a0a0a;
+  color: #9aff9a;
+  font-family: "Courier New", monospace;
+  font-size: 16px;
+  margin: 0;
+  padding: 20px;
+}
+
+#terminal {
+  width: 90%;
+  max-width: 800px;
+  margin: 0 auto;
+  border: 1px solid #1f1f1f;
+  padding: 20px;
+  background: #050505;
+  border-radius: 10px;
+}
+
+.choice {
+  color: #00ffcc;
+  cursor: pointer;
+  display: block;
+  margin: 5px 0;
+}
+
+.choice:hover {
+  color: #ffb300;
+}
